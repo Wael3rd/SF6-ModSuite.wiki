@@ -114,6 +114,44 @@ Other characters can still be loaded normally.
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3126) | C Viper Classic Tombraider C2 | usetrial | C. Viper | 1.0 |
 ---
 
+## Incorrect Costume Loaded
+
+The Costume Slot Loader detects the mod, but the generated costume slot loads a different outfit instead of the intended mod.
+
+During testing, affected Dhalsim mods loaded the **C5 Drive Tech outfit** in place of the selected mod.
+
+So far, this behaviour has only been observed with **Dhalsim** mods.
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/296) | Dhalsim The Wrestler | monkeygigabuster | Dhalsim | 2.0 | Loads the C5 Drive Tech outfit instead of the mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3645) | Mummy Dhalsim | MrWaterMelanin | Dhalsim | 3 | Loads the C5 Drive Tech outfit instead of the mod. |
+
+---
+
+---
+
+## Not Detected / Partial Mods
+
+The Costume Slot Loader currently does not detect mods that only replace individual character parts rather than a complete costume.
+
+During testing, mods that only modify the **head model or accessories** were not detected by the loader.
+
+Examples include:
+
+- Removing or replacing glasses.
+- Head-only replacements.
+
+These mods may still work normally when installed as standard Street Fighter 6 mods, but they are currently **not detected as separate costume slots** by Costume Slot Loader.
+
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C2 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Lens Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
+
+
 ## Not Working
 
 Mods in this section prevent the selected character from loading correctly.
@@ -147,24 +185,4 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Chun-Li | Chewie | Chun-Li | 1.0 | Crashes to desktop. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Mai | Chewie | Mai | 1.0 | Crashes to desktop. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - C. Viper | Chewie | C. Viper | 1.0 | Crashes to desktop. |
----
-
-## Not Detected / Partial Mods
-
-The Costume Slot Loader currently does not detect mods that only replace individual character parts rather than a complete costume.
-
-During testing, mods that only modify the **head model or accessories** were not detected by the loader.
-
-Examples include:
-
-- Removing or replacing glasses.
-- Head-only replacements.
-
-These mods may still work normally when installed as standard Street Fighter 6 mods, but they are currently **not detected as separate costume slots** by Costume Slot Loader.
-
-
-| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
-|---|---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C2 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Lens Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected as a standalone slot. Works if manually added to a compatible C. Viper costume mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2985) | Galaxy Avatar State Dhalsim | Dark Touch Studios | Dhalsim | 3 | |
