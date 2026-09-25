@@ -64,6 +64,11 @@ The character loads and the game continues to run, but the costume appears white
 This occurs when the mod is not correctly reading the **CMD colour table**.
 
 Other characters can still be loaded normally.
+### Examples
+<p align="center">
+<img width="300" alt="CMD_issue_Example_01" src="https://github.com/user-attachments/assets/35239a50-5cb1-4bc4-89d1-a2fd0e989c39" />
+</p>
+
 
 | Mod Link | Mod Name | Mod Author | Character | Version |
 |---|---|---|---|---|
