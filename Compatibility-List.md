@@ -28,3 +28,41 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3573) | More Faithful Midnight Bliss Ingrid | Corythan | Ingrid |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3701) | Ingrid Shiori Novella | SirCheeseburgur | Ingrid |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3541) | Ingrid Durst | SirCheeseburgur | Ingrid |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2505) | Lily Jun Kazama Cosplay | SirCheeseburgur | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2640) | Lily Zoro Cosplay | SirCheeseburgur | Lily |
+
+---
+
+## UV / MDF / Texture Issue
+
+The character loads and the game continues to run, but the costume does not display correctly.
+
+This can include incorrect UV mapping, textures appearing on the wrong parts of the model, incorrect material assignments or other texture/material related problems.
+
+The game will still continue to run and other characters can be loaded normally.
+
+| Mod Link | Mod Name | Mod Author | Character |
+|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1446) | Lily Summer Outfit | CrystalMang0 | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2320) | Lily C1 - Squirrel Girl | HugueKas97 | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/78) | DMC5 Nico Outfit for Lily | monkeygigabuster | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily |
+
+---
+
+## Not Working
+
+Mods in this section prevent the selected character from loading correctly.
+
+The character **fails to load**, and after attempting to load the affected mod, other characters may also fail to load afterwards.
+
+If this happens:
+
+1. Close **Street Fighter 6**.
+2. Remove the affected mod from the Costume Slot Loader folder.
+3. Restart the game.
+4. Add the mod to the compatibility list so the issue can be investigated.
+
+| Mod Link | Mod Name | Mod Author | Character |
+|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily |
