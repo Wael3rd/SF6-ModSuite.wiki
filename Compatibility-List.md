@@ -30,6 +30,18 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3541) | Ingrid Durst | SirCheeseburgur | Ingrid |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2505) | Lily Jun Kazama Cosplay | SirCheeseburgur | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2640) | Lily Zoro Cosplay | SirCheeseburgur | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3988) | CVS Shin Akuma Inspired Color | JAKMM | Akuma |
+---
+
+## Working with Issues
+
+These mods load and can be used, but have one or more known issues.
+
+Check the **Notes** column for details about each mod.
+
+| Mod Link | Mod Name | Mod Author | Character | Notes |
+|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | Adds an additional character slot entry after the Drive Tech entry. Physics also do not work as intended. |
 
 ---
 
@@ -47,8 +59,29 @@ The game will still continue to run and other characters can be loaded normally.
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2320) | Lily C1 - Squirrel Girl | HugueKas97 | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/78) | DMC5 Nico Outfit for Lily | monkeygigabuster | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2995) | Jopok Lily | TonKumaTsu | Lily |
+---
+
+## CMD Colour Issue
+
+The character loads and the game continues to run, but the costume appears white or is missing its intended material colours.
+
+This occurs when the mod is not correctly reading the **CMD colour table**.
+
+Other characters can still be loaded normally.
+
+| Mod Link | Mod Name | Mod Author | Character |
+|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3805) | Specter Akuma | TonKumaTsu | Akuma |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3961) | Marisa Of Silence | TonKumaTsu | Marisa |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3900) | Oni Juri | TonKumaTsu | Juri |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3816) | Specter Zangief | TonKumaTsu | Zangief |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3046) | Imperium Cammy | TonKumaTsu | Cammy |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3810) | Specter Deejay | TonKumaTsu | Dee Jay |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3760) | Minotaur Alex | TonKumaTsu | Alex |
 
 ---
+
 
 ## Not Working
 
@@ -66,3 +99,5 @@ If this happens:
 | Mod Link | Mod Name | Mod Author | Character |
 |---|---|---|---|
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3917) | B Style Cammy Bunny Ver | migerumods | Cammy |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid |
