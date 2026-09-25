@@ -140,6 +140,7 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3752) | C. Viper Concept Outfit | GhostDog | C. Viper | V2 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3107) | C. Viper Trench Coat | AntiSky101 | C. Viper | 1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3015) | C.Viper Lace Lingerie | itsB00 | C. Viper | Unconfirmed | Modular mod reconstructed for Costume Slot Loader testing. Tested with all required skin options using both Regular and Thick variants. Both C1 and C2 versions were tested; neither works. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3909) | Swimsuit C. Viper | itsB00 x IrKyZz | C. Viper | 1 | Modular mod reconstructed for Costume Slot Loader testing. Tested with all required skin options using both Regular and Thick variants. Both C1 and C2 versions were tested; neither works. |
 ---
 
 ## Not Detected / Partial Mods
