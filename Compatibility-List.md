@@ -143,6 +143,10 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3909) | Swimsuit C. Viper | itsB00 x IrKyZz | C. Viper | 1 | Modular mod reconstructed for Costume Slot Loader testing. Tested with all required skin options using both Regular and Thick variants. Both C1 and C2 versions were tested; neither works. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3018) | Mai Racer | Chewie | Mai | 1.1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3018) | Viper Racer | Chewie | C. Viper | 1.1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Cammy | Chewie | Cammy | 1.0 | Crashes to desktop. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Chun-Li | Chewie | Chun-Li | 1.0 | Crashes to desktop. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Mai | Chewie | Mai | 1.0 | Crashes to desktop. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - C. Viper | Chewie | C. Viper | 1.0 | Crashes to desktop. |
 ---
 
 ## Not Detected / Partial Mods
