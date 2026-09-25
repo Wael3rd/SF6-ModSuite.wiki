@@ -42,7 +42,9 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3988) | CVS Shin Akuma Inspired Color | JAKMM | Akuma | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2868) | Oni (Akuma) | GhostDog | Akuma | 1.0 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2822) | Alpha Ken | GhostDog | Ken | 1.1 |
-
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2966) | C.Viper C1 simple edits | itsB00 | C. Viper | 1.0 |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2967) | C. Viper - Coatless C1 | Lilotty | C. Viper | 1.0 |
+| [Discord Exclusive](https://discord.com/channels/718224210270617702/1510597137916887161) | C.Viper Nude C3 | usetrial | C. Viper | 1 |
 ---
 
 ## Working with Issues
@@ -109,7 +111,7 @@ Other characters can still be loaded normally.
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily | 1.1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2995) | Jopok Lily | TonKumaTsu | Lily | 1.0 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3805) | Specter Akuma | TonKumaTsu | Akuma | 1 |
-
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3126) | C Viper Classic Tombraider C2 | usetrial | C. Viper | 1.0 |
 ---
 
 ## Not Working
@@ -133,4 +135,6 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine | 1 | This mod can also crash the game when used normally without Costume Slot Loader, with the issue appearing more frequently on AMD GPU systems. |
-
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3077) | C. Viper Bayonetta C2 | usetrial | C. Viper | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3055) | C. Viper Battlesuit C2 | Sleepy Scrub | C. Viper | 1.1B | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3752) | C. Viper Concept Outfit | GhostDog | C. Viper | V2 | |
