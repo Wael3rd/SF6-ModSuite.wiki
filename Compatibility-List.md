@@ -23,7 +23,6 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3793) | Yasmine with Shoes C1 | ZZtaii | Yasmine |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3938) | Yasmine Josie Rider Outfit | SirCheeseburgur | Yasmine |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3921) | Changli Feixue SuiSui replace Mai | DolinOfficial | Mai |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3797) | RE9 Grace Ashcroft Outfit for Yasmine C2 | monkeygigabuster | Yasmine |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3573) | More Faithful Midnight Bliss Ingrid | Corythan | Ingrid |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3701) | Ingrid Shiori Novella | SirCheeseburgur | Ingrid |
@@ -98,10 +97,11 @@ If this happens:
 3. Restart the game.
 4. Add the mod to the compatibility list so the issue can be investigated.
 
-| Mod Link | Mod Name | Mod Author | Character |
+| Mod Link | Mod Name | Mod Author | Character | notes |
 |---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3917) | B Style Cammy Bunny Ver | migerumods | Cammy |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3917) | B Style Cammy Bunny Ver | migerumods | Cammy | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine | Does not work with Costume Slot Loader. This mod can also crash the game when used normally without Costume Slot Loader, with the issue appearing more frequently on AMD GPU systems. |
