@@ -31,6 +31,8 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2505) | Lily Jun Kazama Cosplay | SirCheeseburgur | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2640) | Lily Zoro Cosplay | SirCheeseburgur | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3988) | CVS Shin Akuma Inspired Color | JAKMM | Akuma |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2868) | Oni (Akuma) | GhostDog | Akuma |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2822) | Alpha Ken | GhostDog | Ken |
 ---
 
 ## Working with Issues
