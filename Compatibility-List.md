@@ -87,12 +87,13 @@ Other characters can still be loaded normally.
 ### Examples
 
 <p align="center">
-  <img width="300" alt="UV Issue Example 01" src="https://github.com/user-attachments/assets/2c376bdf-d1a4-483a-8de6-f486a11624ef" />
+  <img width="280" alt="UV Issue Example 01" src="https://github.com/user-attachments/assets/2c376bdf-d1a4-483a-8de6-f486a11624ef" />
   &nbsp;&nbsp;
-  <img width="300" alt="UV Issue Example 04" src="https://github.com/user-attachments/assets/41b04811-fbcf-40f9-9356-994bd1c0f317" />
-<img width="300" alt="UV_issue_Example_03" src="https://github.com/user-attachments/assets/05252fcf-66b8-4b43-8554-4f54294c0c67" />
-
-
+  <img width="280" alt="UV Issue Example 04" src="https://github.com/user-attachments/assets/41b04811-fbcf-40f9-9356-994bd1c0f317" />
+  <br><br>
+  <img width="280" alt="UV Issue Example 03" src="https://github.com/user-attachments/assets/05252fcf-66b8-4b43-8554-4f54294c0c67" />
+  &nbsp;&nbsp;
+  <img width="280" alt="UV Issue Example 05" src="https://github.com/user-attachments/assets/5e32e74a-05a6-4366-84d7-18a12e448764" />
 </p>
 
 | Mod Link | Mod Name | Mod Author | Character | Version |
