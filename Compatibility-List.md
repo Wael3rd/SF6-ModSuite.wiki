@@ -152,7 +152,6 @@ Examples include:
 
 - Removing or replacing glasses.
 - Head-only replacements.
-- Other mods that only replace individual costume parts.
 
 These mods may still work normally when installed as standard Street Fighter 6 mods, but they are currently **not detected as separate costume slots** by Costume Slot Loader.
 
