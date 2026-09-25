@@ -103,3 +103,5 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3917) | B Style Cammy Bunny Ver | migerumods | Cammy |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri |
