@@ -87,8 +87,8 @@ Other characters can still be loaded normally.
 
 | Mod Link | Mod Name | Mod Author | Character | Version |
 |---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1446) | Lily Summer Outfit | CrystalMang0 | Lily | Unconfirmed |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2320) | Lily C1 - Squirrel Girl | HugueKas97 | Lily | Unconfirmed |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1446) | Lily Summer Outfit | CrystalMang0 | Lily | 1 |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2320) | Lily C1 - Squirrel Girl | HugueKas97 | Lily | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/78) | DMC5 Nico Outfit for Lily | monkeygigabuster | Lily | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily | 1.1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2995) | Jopok Lily | TonKumaTsu | Lily | 1.0 |
