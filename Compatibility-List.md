@@ -138,3 +138,26 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3077) | C. Viper Bayonetta C2 | usetrial | C. Viper | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3055) | C. Viper Battlesuit C2 | Sleepy Scrub | C. Viper | 1.1B | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3752) | C. Viper Concept Outfit | GhostDog | C. Viper | V2 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3107) | C. Viper Trench Coat | AntiSky101 | C. Viper | 1 | |
+
+---
+
+## Not Detected / Partial Mods
+
+The Costume Slot Loader currently does not detect mods that only replace individual character parts rather than a complete costume.
+
+During testing, mods that only modify the **head model or accessories** were not detected by the loader.
+
+Examples include:
+
+- Removing or replacing glasses.
+- Head-only replacements.
+- Other mods that only replace individual costume parts.
+
+These mods may still work normally when installed as standard Street Fighter 6 mods, but they are currently **not detected as separate costume slots** by Costume Slot Loader.
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C2 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected. Head/accessory-only replacement. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Lens Removed | 24KP | C. Viper | 1.1 | Not detected. Head/accessory-only replacement. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Glasses Removed | 24KP | C. Viper | 1.1 | Not detected. Head/accessory-only replacement. |
