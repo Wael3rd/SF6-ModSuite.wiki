@@ -129,6 +129,30 @@ So far, this behaviour has only been observed with **Dhalsim** mods.
 
 ---
 
+## Mod Conflicts / Interaction Issues
+
+Some mods work correctly on their own but can cause problems when loaded alongside certain other mods.
+
+These issues may only appear when a specific combination of costume mods is installed.
+
+### C. Viper Nude C3 — Colour Conflict
+
+When **C.Viper Nude C3** is installed, the following otherwise compatible mods lose their intended colours:
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2966) | C.Viper C1 simple edits | itsB00 | C. Viper | 1.0 | Loses colour when C.Viper Nude C3 is installed. Removing the Nude mod restores the colours. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2967) | C. Viper - Coatless C1 | Lilotty | C. Viper | 1.0 | Loses colour when C.Viper Nude C3 is installed. Removing the Nude mod restores the colours. |
+
+**Conflicting Mod**
+
+| Mod Link | Mod Name | Mod Author | Character | Version |
+|---|---|---|---|---|
+| [Discord Exclusive](https://discord.com/channels/718224210270617702/1510597137916887161) | C.Viper Nude C3 | usetrial | C. Viper | 1 |
+
+Further testing is needed to determine whether this affects all C. Viper C1 costume mods or only specific mods.
+
+Additional testing will also be carried out with other Nude mods to determine whether this behaviour is specific to this mod or related to how Nude/skin mods interact with Costume Slot Loader.
 ---
 
 ## Not Detected / Partial Mods
