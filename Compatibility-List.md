@@ -67,7 +67,6 @@ Other characters can still be loaded normally.
 
 | Mod Link | Mod Name | Mod Author | Character | Version |
 |---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3805) | Specter Akuma | TonKumaTsu | Akuma | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3961) | Marisa Of Silence | TonKumaTsu | Marisa | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3900) | Oni Juri | TonKumaTsu | Juri | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3816) | Specter Zangief | TonKumaTsu | Zangief | 1 |
@@ -85,6 +84,17 @@ This can include incorrect UV mapping, textures appearing on the wrong parts of 
 
 Other characters can still be loaded normally.
 
+### Examples
+
+<p align="center">
+  <img width="300" alt="UV Issue Example 01" src="https://github.com/user-attachments/assets/2c376bdf-d1a4-483a-8de6-f486a11624ef" />
+  &nbsp;&nbsp;
+  <img width="300" alt="UV Issue Example 04" src="https://github.com/user-attachments/assets/41b04811-fbcf-40f9-9356-994bd1c0f317" />
+<img width="300" alt="UV_issue_Example_03" src="https://github.com/user-attachments/assets/05252fcf-66b8-4b43-8554-4f54294c0c67" />
+
+
+</p>
+
 | Mod Link | Mod Name | Mod Author | Character | Version |
 |---|---|---|---|---|
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1446) | Lily Summer Outfit | CrystalMang0 | Lily | 1 |
@@ -92,6 +102,7 @@ Other characters can still be loaded normally.
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/78) | DMC5 Nico Outfit for Lily | monkeygigabuster | Lily | 1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily | 1.1 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2995) | Jopok Lily | TonKumaTsu | Lily | 1.0 |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3805) | Specter Akuma | TonKumaTsu | Akuma | 1 |
 
 ---
 
@@ -116,3 +127,4 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine | 1 | This mod can also crash the game when used normally without Costume Slot Loader, with the issue appearing more frequently on AMD GPU systems. |
+
