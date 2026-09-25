@@ -115,4 +115,4 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid | 1.01 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | 1.0 | |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine | 1 | Does not work with Costume Slot Loader. This mod can also crash the game when used normally without Costume Slot Loader, with the issue appearing more frequently on AMD GPU systems. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3904) | Yasmine shorts | Jeans22 | Yasmine | 1 | This mod can also crash the game when used normally without Costume Slot Loader, with the issue appearing more frequently on AMD GPU systems. |
