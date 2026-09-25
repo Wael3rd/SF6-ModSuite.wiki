@@ -98,7 +98,7 @@ If this happens:
 4. Add the mod to the compatibility list so the issue can be investigated.
 
 | Mod Link | Mod Name | Mod Author | Character | notes |
-|---|---|---|---|
+|---|---|---|---|---|
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1874) | Lily Haruka Hoodie | SirCheeseburgur | Lily | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3917) | B Style Cammy Bunny Ver | migerumods | Cammy | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3699) | Chique Casual Ingrid | Amaso | Ingrid | |
