@@ -53,7 +53,7 @@ Check the **Notes** column for details about each mod.
 
 | Mod Link | Mod Name | Mod Author | Character | Version | Notes |
 |---|---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Adds an additional character slot entry after the Drive Tech entry. Physics also do not work as intended. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Adds an additional character slot entry with Drive tech after the Athena entry. Physics also do not work as intended. |
 
 ---
 
