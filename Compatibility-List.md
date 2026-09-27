@@ -1,4 +1,6 @@
-# Costume Mod Compatibility List
+# Costume Mod Compatibility List 1.6.0
+
+# Costume Mod Compatibility List for 1.5.0
 
 This page contains costume mods that have been tested with the **SF6 Costume Slot Loader**.
 
