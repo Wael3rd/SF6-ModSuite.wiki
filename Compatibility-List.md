@@ -67,6 +67,7 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1440) | AKI as Yor Forger | Remy2FANG | A.K.I. | 1 | |
 | Removed Mod | A.K.I C1 Swimsuit | FrancisLouis | A.K.I. | 1.0 | Mod page/file has been removed. Tested copy works correctly. |
 | Removed Mod | A.K.I C1 No Skirt N Tights | FrancisLouis | A.K.I. | Unconfirmed | C1 version of the C2 mod listed above. Mod page/file has been removed. Tested copy works correctly. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Previously created an additional Drive Tech slot. Fixed in the current loader build and now works correctly. |
 ---
 
 ## Working with Issues
@@ -75,9 +76,8 @@ These mods load and can be used, but still have one or more known issues with th
 
 | Mod Link | Mod Name | Mod Author | Character | Version | Notes |
 |---|---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Creates an additional costume slot. The mod loads correctly in one slot, but the following slot loads the C5 Drive Tech outfit. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | Loads, but uses the wrong face model/texture. |
-
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/645) | Dance Outfit for Cammy | Nobrandburger | Cammy | Unconfirmed | Legacy mod using an older texture version. The mod crashes when used normally without Costume Slot Loader. With the loader it no longer crashes and a costume slot is assigned, but the slot displays the unmodified C1 or C2 outfit depending on the selected variant. |
 
 
 <details>
