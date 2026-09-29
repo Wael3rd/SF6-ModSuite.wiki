@@ -1,4 +1,4 @@
-# Costume Mod Compatibility List 1.7.0
+# Costume Mod Compatibility List 1.8.0
 
 
 > **New Test Pass:** Major improvements have been made to Costume Slot Loader since the previous compatibility tests.  
