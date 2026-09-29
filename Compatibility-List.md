@@ -1,14 +1,68 @@
-# Costume Mod Compatibility List 1.6.0
+# Costume Mod Compatibility List 1.7.0
 
-# Costume Mod Compatibility List for 1.5.0
 
-This page contains costume mods that have been tested with the **SF6 Costume Slot Loader**.
-
-Compatibility results are based on testing with the current **Pre-Release** build and may change as development continues.
-
-> **Version** refers to the version of the mod that was tested. If a mod is updated, its compatibility may need to be tested again.
+> **New Test Pass:** Major improvements have been made to Costume Slot Loader since the previous compatibility tests.  
+> The results below reflect the current Pre-Release build and replace results from the earlier test pass.
 
 ---
+
+## Working 100%
+
+These mods have been tested with the current build and load and function correctly with no known compatibility issues.
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3214) | Aloha Ryu | SirCheeseburgur | Ryu | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2663) | Vagrant Ryu | GhostDog | Ryu | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1693) | AKUMA C2 | ZERO | Akuma | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2822) | Alpha Ken | GhostDog | Ken | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1145) | SFV Style Ken | Nxus64 | Ken | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3897) | Ken SFV Hairstyle (V2) | FlashDBC | Ken | 1 | Partial mod. Now loads correctly as its own C2 slot. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/126) | VEGETA MAJIN DRAGON BALL (KEN) | MrMorritos3D | Ken | 1.00 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Cammy | Chewie | Cammy | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Chun-Li | Chewie | Chun-Li | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Mai | Chewie | Mai | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - C. Viper | Chewie | C. Viper | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/78) | DMC5 Nico Outfit for Lily | monkeygigabuster | Lily | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3816) | Specter Zangief | TonKumaTsu | Zangief | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3645) | Mummy Dhalsim | DarkTouchStudios | Dhalsim | 3 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3900) | Oni Juri | TonKumaTsu | Juri | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3781) | Juri Drive Tech Wear Alt | THEJAMK | Juri | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer A.K.I. | Chewie | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2966) | C.Viper C1 simple edits | itsB00 | C. Viper | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3909) | Swimsuit C. Viper | itsB00 x IrKyZz | C. Viper | 1.0 | Modular mod. Both Regular and Thick variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3015) | C. Viper Lace Lingerie C1 + C2 | itsB00 | C. Viper | Unconfirmed | Modular mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2967) | C. Viper - Coatless C1 | Lilotty | C. Viper | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C2 - Glasses Removed | 24KP | C. Viper | 1.1 | Partial mod. Now works correctly on its own and removes the glasses from C2 as intended. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3046) | Imperium Cammy | TonKumaTsu | Cammy | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3711) | Cammy Drive Tech Wear Alt | THEJAMK | Cammy | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3810) | Specter Deejay | TonKumaTsu | Dee Jay | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/296) | Dhalsim The Wrestler | monkeygigabuster | Dhalsim | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3018) | Mai Racer | Chewie | Mai | 1.1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3018) | Viper Racer | Chewie | C. Viper | 1.1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3717) | Manon Drive Tech Wear Alt | THEJAMK | Manon | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3760) | Minotaur Alex | TonKumaTsu | Alex | 1 | |
+
+---
+
+## Working with Issues
+
+These mods load and can be used, but still have one or more known issues with the current Costume Slot Loader build.
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Creates an additional costume slot. The mod loads correctly in one slot, but the following slot loads the C5 Drive Tech outfit. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | Loads, but uses the wrong face model/texture. |
+
+
+
+<details>
+<summary><strong>Older v1.5.0 Compatibility Tests</strong></summary>
+
+> These results were recorded using **Costume Slot Loader v1.5.0** and are kept temporarily for retesting.
+>
+> Major compatibility improvements have been made since this version, so these results should not be considered current.
 
 ## Working 100%
 
@@ -47,6 +101,33 @@ These mods have been tested and currently load and function correctly with no kn
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2966) | C.Viper C1 simple edits | itsB00 | C. Viper | 1.0 |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2967) | C. Viper - Coatless C1 | Lilotty | C. Viper | 1.0 |
 | [Discord Exclusive](https://discord.com/channels/718224210270617702/1510597137916887161) | C.Viper Nude C3 | usetrial | C. Viper | 1 |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3930) | Yasmine Drive Tech Wear Alt | THEJAMK | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3929) | C Viper Drive Tech Wear Alt | THEJAMK | C. Viper | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3782) | Marisa Drive Tech Wear Alt | THEJAMK | Marisa | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3718) | Aki Drive Tech Wear Alt | THEJAMK | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3716) | Lily Drive Tech Wear Alt | THEJAMK | Lily | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3712) | Mai Drive Tech Wear Alt | THEJAMK | Mai | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3710) | Chun Li Drive Tech Wear Alt | THEJAMK | Chun-Li | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3665) | Ingrid Drive Tech Wear Alt | THEJAMK | Ingrid | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3368) | SFV ALEX | THEJAMK | Alex | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3990) | Sporty Shorts for Yasmine | beanpole_brando | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3857) | Yasmine No Jacket with Shoes C1 | ZZtaii | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3793) | Yasmine with Shoes C1 | ZZtaii | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3938) | Yasmine Josie Rider Outfit | SirCheeseburgur | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3797) | RE9 Grace Ashcroft Outfit for Yasmine C2 | monkeygigabuster | Yasmine | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3573) | More Faithful Midnight Bliss Ingrid | Corythan | Ingrid | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3701) | Ingrid Shiori Novella | SirCheeseburgur | Ingrid | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3541) | Ingrid Durst | SirCheeseburgur | Ingrid | 1.1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2505) | Lily Jun Kazama Cosplay | SirCheeseburgur | Lily | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2640) | Lily Zoro Cosplay | SirCheeseburgur | Lily | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3988) | CVS Shin Akuma Inspired Color | JAKMM | Akuma | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2868) | Oni (Akuma) | GhostDog | Akuma | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1446) | Lily Summer Outfit | CrystalMang0 | Lily | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2320) | Lily C1 - Squirrel Girl | HugueKas97 | Lily | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/815) | Lily Angel | Haise Sasaki | Lily | 1.1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2995) | Jopok Lily | TonKumaTsu | Lily | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3805) | Specter Akuma | TonKumaTsu | Akuma | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C1 - Lens Removed | 24KP | C. Viper | 1.1 | Partial mod. Loads correctly on its own and removes the C1 lens mesh as intended. |
 ---
 
 ## Working with Issues
@@ -213,3 +294,5 @@ If this happens:
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - Mai | Chewie | Mai | 1.0 | Crashes to desktop. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3166) | DOA 4 Christie - C. Viper | Chewie | C. Viper | 1.0 | Crashes to desktop. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2985) | Galaxy Avatar State Dhalsim | Dark Touch Studios | Dhalsim | 3 | |
+
+</details>
