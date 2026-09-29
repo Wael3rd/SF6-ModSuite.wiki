@@ -1,6 +1,11 @@
 # Costume Mod Compatibility List 1.8.0
-
-
+> **Current Test Build**
+>
+> The current test setup contains **55 extra costume outfits** loaded at the same time.
+>
+> During the latest audit, the Costume Slot Loader automatically repaired **40 compatibility issues in mods made for older versions of Street Fighter 6**.
+>
+> Of the current test set, only one explicit load rejection was reported by the audit: a slot from **AoD replace Ingrid**, caused by a mesh/material mismatch involving `esf_Hair00`.
 > **New Test Pass:** Major improvements have been made to Costume Slot Loader since the previous compatibility tests.  
 > The results below reflect the current Pre-Release build and replace results from the earlier test pass.
 
@@ -84,7 +89,7 @@ These mods load and can be used, but still have one or more known issues with th
 
 | Mod Link | Mod Name | Mod Author | Character | Version | Notes |
 |---|---|---|---|---|---|
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | Loads, but uses the wrong face model/texture. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | One generated slot is rejected by the loader. The audit reports that `part 00` contains a mesh material (`esf_Hair00`) that is not present in its material file. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/645) | Dance Outfit for Cammy | Nobrandburger | Cammy | Unconfirmed | Legacy mod using an older texture version. The mod crashes when used normally without Costume Slot Loader. With the loader it no longer crashes and a costume slot is assigned, but the slot displays the unmodified C1 or C2 outfit depending on the selected variant. |
 
 ## Mod Conflicts / Interaction Issues
