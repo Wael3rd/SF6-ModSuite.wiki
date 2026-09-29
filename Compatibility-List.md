@@ -54,6 +54,19 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - No Bottoms | SweetFluff3D | A.K.I. | 1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - No Sleeves | SweetFluff3D | A.K.I. | 1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - Nude | SweetFluff3D | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2832) | A.K.I C4 | Lilotty | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1986) | A.K.I. - Leather Suit | Unconfirmed | A.K.I. | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1048) | AKI Strapped - With Shirt | usetrial | A.K.I. | Unconfirmed | Both bundled variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1048) | AKI Strapped - No Shirt | usetrial | A.K.I. | 1 | Both bundled variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1040) | A.K.I Bottomless - With Panties | FrancisLouis | A.K.I. | 1 | Both variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1040) | A.K.I Bottomless - Without Panties | FrancisLouis| A.K.I. | 1 | Both variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1044) | A.K.I C2 No Skirt N Tights - Only Tights | FrancisLouis | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1044) | A.K.I C2 No Skirt N Tights - No Skirt | FrancisLouis | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1044) | A.K.I C2 No Skirt N Tights - No Skirt N Tights | FrancisLouis | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1044) | A.K.I C2 No Skirt N Tights - No Tights | FrancisLouis | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1440) | AKI as Yor Forger | Remy2FANG | A.K.I. | 1 | |
+| Removed Mod | A.K.I C1 Swimsuit | FrancisLouis | A.K.I. | 1.0 | Mod page/file has been removed. Tested copy works correctly. |
+| Removed Mod | A.K.I C1 No Skirt N Tights | FrancisLouis | A.K.I. | Unconfirmed | C1 version of the C2 mod listed above. Mod page/file has been removed. Tested copy works correctly. |
 ---
 
 ## Working with Issues
