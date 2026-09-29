@@ -87,6 +87,14 @@ These mods load and can be used, but still have one or more known issues with th
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | Loads, but uses the wrong face model/texture. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/645) | Dance Outfit for Cammy | Nobrandburger | Cammy | Unconfirmed | Legacy mod using an older texture version. The mod crashes when used normally without Costume Slot Loader. With the loader it no longer crashes and a costume slot is assigned, but the slot displays the unmodified C1 or C2 outfit depending on the selected variant. |
 
+## Mod Conflicts / Interaction Issues
+
+Some mods work correctly on their own but cause compatibility problems with other costume slots when installed at the same time.
+
+| Mod Link | Mod Name | Mod Author | Character | Version | Notes |
+|---|---|---|---|---|---|
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1609) | Cammy 2B Reincarnation | THEJAMK | Cammy | Unconfirmed | Works correctly in its own slot, but causes other tested Cammy mods that normally work 100% to lose their colours. |
+
 
 <details>
 <summary><strong>Older v1.5.0 Compatibility Tests</strong></summary>
