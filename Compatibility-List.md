@@ -75,7 +75,7 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3579) | Ingrid as Athena (KOF97) | Amaso | Ingrid | 1.01 | Previously created an additional Drive Tech slot. Fixed in the current loader build and now works correctly. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2156) | Cammy - SF5 Costume 3 | MythicNoob | Cammy | 1 | Custom/SF5-style hair variant. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2156) | Cammy - SF5 Costume 3 - Original Hair | MythicNoob | Cammy | 1 | Original SF6 hair variant. |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2676) | Unconfirmed | Unconfirmed | Cammy | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2676) | Cammy cosplay Zani | Nobrandburger | Cammy | 1.01 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3911) | Cammy Alt Costume Bare Legs | JAMK and ZZtaii | Cammy | 1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/466) | Cammy Alt Costume | THEJAMK | Cammy | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2833) | Cammy C4 - No Hat and Straps | Lilotty | Cammy | 1.0 |  |
