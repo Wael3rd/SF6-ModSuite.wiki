@@ -32,7 +32,7 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3084) | TFD Racer Juri | Chewie | Juri | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2966) | C.Viper C1 simple edits | itsB00 | C. Viper | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3909) | Swimsuit C. Viper | itsB00 x IrKyZz | C. Viper | 1.0 | Modular mod. Both Regular and Thick variants tested and working. |
-| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3015) | C. Viper Lace Lingerie C1 + C2 | itsB00 | C. Viper | Unconfirmed | Modular mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3015) | C. Viper Lace Lingerie C1 + C2 | itsB00 | C. Viper | 1 | Modular mod. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2967) | C. Viper - Coatless C1 | Lilotty | C. Viper | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2972) | C. Viper C2 - Glasses Removed | 24KP | C. Viper | 1.1 | Partial mod. Now works correctly on its own and removes the glasses from C2 as intended. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3046) | Imperium Cammy | TonKumaTsu | Cammy | 1.0 | |
@@ -43,7 +43,17 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3018) | Viper Racer | Chewie | C. Viper | 1.1 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3717) | Manon Drive Tech Wear Alt | THEJAMK | Manon | 1.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3760) | Minotaur Alex | TonKumaTsu | Alex | 1 | |
-
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/4031) | Yasmine Bananza Pants Only | beanpole_brando | Yasmine | 1 | Main Pants Only variant. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/4031) | Yasmine Bananza Complete | beanpole_brando | Yasmine | 1 | Complete main-file variant. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/4031) | Yasmine Bananza Complete No Hairband | beanpole_brando | Yasmine | 1 | Complete variant with optional No Hairband mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/4031) | Yasmine Bananza Pants Only No Hairband | beanpole_brando | Yasmine | 1 | Pants Only variant with optional No Hairband mod. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1691) | Topless A.K.I C3 | FishBoy | A.K.I. | 1.0 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1591) | A.K.I No Sleeves | Crathix | A.K.I. | 1.0 | Partial mod. Removes the sleeves from Outfit 1 as intended. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - Only Accessories | SweetFluff3D | A.K.I. | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | Only Accessories - Barefoot - Pubic Hair | SweetFluff3D | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - No Bottoms | SweetFluff3D | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - No Sleeves | SweetFluff3D | A.K.I. | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1043) | A.K.I. Outfit 01 Nude Natural - Nude | SweetFluff3D | A.K.I. | 1 | |
 ---
 
 ## Working with Issues
