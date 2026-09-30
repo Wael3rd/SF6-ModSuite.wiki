@@ -1,3 +1,8 @@
+# Community Known issues 1.9.0
+
+<details>
+
+
 # Costume Mod Compatibility List 1.8.1
 > **Current Test Build**
 >
