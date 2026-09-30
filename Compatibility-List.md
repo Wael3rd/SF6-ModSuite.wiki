@@ -81,6 +81,10 @@ These mods have been tested with the current build and load and function correct
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2833) | Cammy C4 - No Hat and Straps | Lilotty | Cammy | 1.0 |  |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2850) | Cammy C4 Tan Lines Removal and Pale Skin | 24KP | Cammy | 2.0 | |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3757) | Cammy Fiona Costume | GhostDog | Cammy | 2 |  |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/171) | Cammy Nude Natural Outfit 02 | SweetFluff3D | Cammy | 1 | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1881) | Cammy Chinese Dress | Nobrandburger | Cammy | 1 | All 4 variants tested and working. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/1712) | Cammy tifa costume | Haise Sasaki | Cammy | Unconfirmed | |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2007) | Cammy - Escape from Shadaloo | Lilotty | Cammy | main | |
 ---
 
 ## Working with Issues
@@ -90,6 +94,7 @@ These mods load and can be used, but still have one or more known issues with th
 | Mod Link | Mod Name | Mod Author | Character | Version | Notes |
 |---|---|---|---|---|---|
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/3977) | AoD replace Ingrid | DolinOfficial | Ingrid | 1 | One generated slot is rejected by the loader. The audit reports that `part 00` contains a mesh material (`esf_Hair00`) that is not present in its material file. |
+| [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/2277) | Camo Cammy | GhostDog | Cammy | 1.0 | Loader assigns a slot, but the slot loads the default C2 outfit instead of the mod. |
 | [Nexus Mods](https://www.nexusmods.com/streetfighter6/mods/645) | Dance Outfit for Cammy | Nobrandburger | Cammy | Unconfirmed | Legacy mod using an older texture version. The mod crashes when used normally without Costume Slot Loader. With the loader it no longer crashes and a costume slot is assigned, but the slot displays the unmodified C1 or C2 outfit depending on the selected variant. |
 
 ## Mod Conflicts / Interaction Issues
