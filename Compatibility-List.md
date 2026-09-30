@@ -1,4 +1,4 @@
-# Costume Mod Compatibility List 1.8.0
+# Costume Mod Compatibility List 1.8.1
 > **Current Test Build**
 >
 > The current test setup contains **55 extra costume outfits** loaded at the same time.
